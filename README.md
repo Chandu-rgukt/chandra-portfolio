@@ -1,73 +1,82 @@
-# Welcome to your Lovable project
+# 🚀 Chandra Sekhar Baddipudi — Animated Developer Portfolio
 
-## Project info
+A **highly animated, experimental one-page portfolio** built to showcase my work as a **Fresher Full Stack Web Developer (MERN + AI)**.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This portfolio focuses on **motion-first design**, immersive interactions, and modern frontend engineering — breaking away from traditional static portfolios.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+- 🎬 Heavy animations & transitions
+- 🖱️ Cursor-based interactive effects
+- 🧊 3D visual elements
+- 🎨 Dark gradient modern theme
+- 📜 Smooth scroll & section reveals
+- 🧩 Modular React component architecture
+- ⚡ Performance-optimized & deployment ready
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🛠️ Tech Stack
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
+**Frontend**
+- React.js
 - Tailwind CSS
 
-## How can I deploy this project?
+**Animations & Motion**
+- Framer Motion
+- 3D / Motion-based UI techniques
+- Scroll & cursor-driven effects
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+**Deployment**
+- Vercel
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 🧑‍💻 About Me
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+I am a **Fresher Full Stack Web Developer** with strong foundations in the **MERN stack** and hands-on experience building **AI-integrated and real-time applications**.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+I enjoy creating:
+- Interactive user experiences
+- Performance-focused web apps
+- Clean, scalable frontend architectures
+
+---
+
+## 🚀 Projects Featured
+
+- **CrewChat** – Real-time chat application  
+- **QuickBlog AI** – AI-assisted blogging platform  
+- **AI Resume Builder** – Smart resume generation system  
+- **E-Cart Application** – Full-stack e-commerce app  
+- **Note Pad App** – Lightweight note-taking tool  
+- **Inventory Management System** – CRUD-based management platform  
+- **Authentication App** – Secure login & authentication flow  
+
+Each project is showcased with live demos, tech stack details, and animated interactions.
+
+---
+
+## 📄 Resume
+
+You can download my resume here:  
+👉 [Download Resume](https://drive.google.com/file/d/11HswfbxjaVp6dwRMGysAYatR12vyC6rn/view)
+
+---
+
+## 🌐 Connect With Me
+
+- **Email:** chandrasekharjnvnellore@gmail.com  
+- **GitHub:** https://github.com/Chandu-rgukt  
+- **LinkedIn:** https://www.linkedin.com/in/chandra-sekhar-baddipud  
+- **LeetCode:** https://leetcode.com/u/chandra_RGUKT/
+
+---
+
+## 📦 Setup & Run Locally
+
+```bash
+npm install
+npm run dev
