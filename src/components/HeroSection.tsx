@@ -2,9 +2,10 @@ import { motion } from 'framer-motion';
 import { ArrowDown, Download, Sparkles } from 'lucide-react';
 import ParticleField from './ParticleField';
 
+
 const HeroSection = () => {
   const nameLetters = "Chandra Sekhar Baddipudi".split("");
-  
+
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -46,29 +47,29 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <ParticleField />
-      
+
       {/* Gradient overlays */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background z-10" />
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-neon-cyan/10 rounded-full blur-[100px] animate-pulse-glow" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-magenta/10 rounded-full blur-[100px] animate-pulse-glow animation-delay-500" />
-      
+
       <div className="relative z-20 container mx-auto px-6 text-center">
         {/* Profile Image */}
         <motion.div
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          transition={{ 
+          transition={{
             type: "spring",
             stiffness: 100,
             damping: 15,
-            delay: 0.2 
+            delay: 0.2
           }}
           className="relative mx-auto mb-8 w-32 h-32 md:w-40 md:h-40"
         >
           <div className="absolute inset-0 rounded-full bg-gradient-primary animate-spin-slow opacity-50" />
           <div className="absolute inset-1 rounded-full bg-background" />
           <img
-            src="https://ik.imagekit.io/chandujnv/profile%20pic.jpeg"
+            src="https://ik.imagekit.io/chandujnv/WhatsApp%20Image%202026-02-09%20at%205.18.01%20PM.jpeg"
             alt="Chandra Sekhar Baddipudi"
             className="absolute inset-2 rounded-full object-cover w-[calc(100%-16px)] h-[calc(100%-16px)]"
           />
@@ -93,7 +94,7 @@ const HeroSection = () => {
               key={index}
               variants={letterVariants}
               className={`inline-block ${letter === " " ? "w-4" : ""} gradient-text`}
-              style={{ 
+              style={{
                 display: letter === " " ? "inline-block" : "inline-block",
               }}
             >
@@ -137,7 +138,7 @@ const HeroSection = () => {
               →
             </motion.span>
           </motion.a>
-          
+
           <motion.a
             href="https://drive.google.com/file/d/11HswfbxjaVp6dwRMGysAYatR12vyC6rn/view"
             target="_blank"
